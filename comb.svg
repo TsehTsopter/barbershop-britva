@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 420">
-  <circle fill="#f66b3c" cx="240" cy="210" r="175"/>
-  <g transform="rotate(-35 240 210)" stroke="#182739" stroke-linecap="round">
-    <path stroke-width="42" d="M60 160h360"/>
-    <path stroke-width="13" d="M60 160v105 M420 160v105"/>
-    <path stroke-dasharray="9 10" stroke-linecap="butt" stroke-width="99" d="M78 219H409"/>
-  </g>
-</svg>
