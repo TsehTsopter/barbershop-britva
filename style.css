@@ -70,6 +70,20 @@ footer h2, footer p { margin: 0; }
 address { font-style: normal; }
 footer small { width: 100%; margin-top: 20px; }
 
+/* Прайс и карточки мастеров */
+li span { color: #565957; }
+.team { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+article {
+  padding: 30px;
+  border-left: 6px solid #f66b3c;
+  background: #f0e7d4;
+}
+#visit details { border-bottom: 1px solid #bbb5a8; padding-bottom: 16px; }
+@media (max-width: 760px) {
+  .team { grid-template-columns: 1fr; }
+  li span { order: 1; width: 100%; font-size: 15px; }
+}
+
 @media (max-width: 900px) {
   nav { order: 1; width: 100%; gap: 12px; justify-content: center; }
 }
